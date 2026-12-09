@@ -1,0 +1,6 @@
+[
+  {"id":"operations","name":"運営","description":"クランの運営と、みんなが心地よく過ごせる場所づくり。","order":1},
+  {"id":"streamers","name":"ストリーマー部門","description":"ゲームの楽しさを発信し、交流の輪を広げるクリエイター。","order":2},
+  {"id":"technology","name":"技術部門","description":"ツール・配信環境・制作技術で活動をサポート。","order":3},
+  {"id":"planning","name":"企画部門","description":"イベントや大会を通して新しい思い出をつくる。","order":4}
+]

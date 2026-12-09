@@ -1,0 +1,13 @@
+{
+  "name": "Bond Ringage",
+  "shortName": "BRG",
+  "siteTitle": "Bond Ringage Official Website",
+  "tagline": "仲間とつながる、絆で広がるゲームライフ。",
+  "description": "勝敗だけじゃない、仲間と過ごす時間も大切に。Bond Ringageは、ゲームを通じてつながり、交流を楽しむゲーミングクランです。",
+  "about": "ゲームが好きな気持ちをきっかけに、初めましての誰かが大切な仲間になっていく。BRGはそれぞれのペースを尊重しながら、配信・イベント・交流を楽しむコミュニティを目指しています。",
+  "logo": "assets/images/brg-mark.svg",
+  "heroImage": "assets/images/hero-bg.svg",
+  "siteUrl": "",
+  "social": { "x": "", "youtube": "", "discord": "" },
+  "contact": { "enabled": false, "endpoint": "/api/contact", "turnstileSiteKey": "" }
+}

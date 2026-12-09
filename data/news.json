@@ -1,0 +1,7 @@
+[
+  {"id":"sample-welcome","date":"2026-12-09","category":"重要","title":"Bond Ringage 公式サイトへようこそ","body":"Bond Ringageの公式サイトを公開しました。\nメンバー紹介やスケジュールなど、クランの情報をこの場所からお届けします。\n\n※こちらは動作確認用のサンプル投稿です。","thumbnail":"","pinned":true},
+  {"id":"sample-event","date":"2026-12-06","category":"イベント","title":"交流ゲームナイト開催のお知らせ","body":"みんなで楽しめるゲームナイトを企画しています。\n参加方法や時間は、スケジュールをチェックしてください。\n\n※このお知らせはサンプルです。","thumbnail":"","pinned":false},
+  {"id":"sample-members","date":"2026-11-22","category":"メンバー","title":"メンバー紹介ページを更新しました","body":"各部門のメンバーとプロフィールが見られるようになりました。\n気になるメンバーを探してみてください。\n\n※このお知らせはサンプルです。","thumbnail":"","pinned":false},
+  {"id":"sample-tournament","date":"2026-11-10","category":"大会","title":"クラン内カスタム大会の企画について","body":"部門を超えて参加できるカスタム大会を検討中です。\n\n※このお知らせはサンプルです。","thumbnail":"","pinned":false},
+  {"id":"sample-info","date":"2026-10-18","category":"お知らせ","title":"公式サイトの機能をご紹介","body":"お知らせ検索、イベントカレンダー、メンバー紹介などを利用できます。\n\n※このお知らせはサンプルです。","thumbnail":"","pinned":false}
+]

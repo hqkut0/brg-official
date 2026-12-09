@@ -1,0 +1,7 @@
+[
+  {"id":"sample-night","title":"BRG ゲームナイト","date":"2026-12-18","start":"20:00","end":"22:00","category":"交流","game":"Overwatch 2","description":"気軽に参加できる交流会です。（サンプルイベント）","organizer":"企画部門","url":""},
+  {"id":"sample-stream","title":"メンバー合同配信","date":"2026-12-23","start":"21:00","end":"23:00","category":"配信","game":"Minecraft","description":"メンバーでわいわい遊ぶ配信です。（サンプルイベント）","organizer":"ストリーマー部門","url":""},
+  {"id":"sample-custom","title":"年末カスタム大会","date":"2026-12-28","start":"19:30","end":"22:30","category":"大会","game":"VALORANT","description":"クラン内のカスタムマッチ。（サンプルイベント）","organizer":"企画部門","url":""},
+  {"id":"sample-meet","title":"新年交流会","date":"2027-01-09","start":"20:00","end":"21:30","category":"交流","game":"Minecraft","description":"新年の交流会。（サンプルイベント）","organizer":"運営","url":""},
+  {"id":"sample-past","title":"冬の交流会","date":"2026-11-21","start":"20:00","end":"22:00","category":"交流","game":"Overwatch 2","description":"終了したイベントの表示例。（サンプルイベント）","organizer":"運営","url":""}
+]
